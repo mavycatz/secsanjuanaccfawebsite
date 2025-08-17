@@ -1,0 +1,14 @@
+Script started
+Invalid request method
+Script started
+POST request received
+File received: Array
+(
+    [name] => news_image.jpg
+    [full_path] => news_image.jpg
+    [type] => image/jpeg
+    [tmp_name] => /tmp/phpC3VHVZ
+    [error] => 0
+    [size] => 71111
+)
+

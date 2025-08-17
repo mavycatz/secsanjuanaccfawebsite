@@ -1,0 +1,227 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+body {
+    margin: 0;
+    font-family: 'Raleway', sans-serif; 
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    background: #E6F7FF;
+}
+
+:root {
+    --primary-blue: #6EC1E4; 
+    --dark-blue: #4CA3D7; 
+    --hover-blue: #66B6D1; 
+    --text-light: #FFFFFF; 
+}
+
+.top-nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 50px; 
+    background: var(--primary-blue);
+    color: var(--text-light);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px 20px;
+    font-size: 14px;
+    z-index: 1000;
+}
+
+.top-nav .logo-container {
+    display: flex;
+    align-items: center;
+    gap: 8px; 
+}
+
+.top-nav .logo {
+    width: 35px;
+    height: 35px;
+}
+
+.top-nav .logo-text {
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px; 
+    font-weight: 600;
+    color: var(--text-light);
+    line-height: 1; 
+}
+
+
+.top-nav .search-container {
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+.top-nav .search-container input {
+    padding: 6px;
+    border: none;
+    border-radius: 4px 0 0 4px;
+    font-size: 12px;
+    outline: none;
+    flex-grow: 1;
+}
+
+.top-nav .search-container button {
+    padding: 6px 10px;
+    background: var(--hover-blue);
+    color: var(--text-light);
+    border: none;
+    cursor: pointer;
+    border-radius: 0 4px 4px 0;
+    transition: 0.3s;
+    font-size: 12px;
+}
+
+.top-nav .search-container button:hover {
+    background: var(--dark-blue);
+}
+
+.sidebar {
+    width: 180px;
+    height: calc(100vh - 50px);
+    background: var(--primary-blue);
+    position: fixed;
+    top: 50px;
+    left: 0;
+    display: flex;
+    flex-direction: column;
+    padding-top: 10px;
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+    z-index: 900;
+    overflow: hidden;
+}
+
+
+.nav-links {
+    display: flex;
+    flex-direction: column;
+}
+
+.nav-item a {
+    display: flex;
+    align-items: center;
+    padding: 12px 15px;
+    color: var(--text-light);
+    text-decoration: none;
+    font-size: 15px;
+    transition: background 0.15s ease-in-out, color 0.15s ease-in-out, border-left 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+    border-left: 3px solid transparent;
+    letter-spacing: 0.5px;
+    font-weight: 600;
+}
+
+.nav-item a i {
+    margin-right: 8px;
+    font-size: 16px;
+}
+
+.nav-item a:hover {
+    background: rgba(255, 215, 0, 0.1);
+    border-left: 3px solid rgba(255, 215, 0, 0.8); 
+    color: rgba(255, 215, 0, 0.9); 
+    box-shadow: 2px 0 5px rgba(255, 215, 0, 0.1);
+}
+
+.nav-item a.active {
+    background: var(--dark-blue);
+    border-left: 4px solid var(--text-light);
+    font-weight: bold;
+}
+
+.content {
+    margin-left: 180px;
+    margin-top: 50px;
+    padding: 15px;
+    font-size: 14px;
+    height: calc(100vh - 50px);
+    overflow-y: auto;
+}
+
+.sidebar-footer {
+    color: var(--text-light);
+    text-align: center;
+    padding: 10px;
+    position: fixed;
+    bottom: 0;
+    max-width: 170px;
+    font-size: 13px;
+}
+#searchResults {
+    position: absolute;
+    background: white;
+    border: 1px solid #ddd;
+    max-height: 200px;
+    overflow-y: auto;
+    width: 200px;
+    display: none; 
+    z-index: 1000;
+}
+
+.search-item {
+    padding: 8px;
+    cursor: pointer;
+    border-bottom: 1px solid #ddd;
+}
+
+.search-item:hover {
+    background-color: #f0f0f0;
+}
+.logout a {
+    display: block;
+    padding: 8px 14px;
+    font-size: 14px;
+    color: #fff;
+    font-weight: bold;
+    text-transform: uppercase;
+    text-decoration: none;
+    background: linear-gradient(45deg, #6ec6ff, #42a5f5);
+    border-radius: 6px;
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.logout a:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 10px rgba(66, 165, 245, 0.7);
+}
+
+.logout a::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    width: 0;
+    height: 2px;
+    background: white;
+    transition: width 0.3s ease, left 0.3s ease;
+}
+
+.logout a:hover::after {
+    width: 100%;
+    left: 0;
+}
+.user {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background-color: #f3f4f6;
+    color: #374151;
+    padding: 8px 16px;
+    border-radius: 999px;
+    font-weight: 600;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.user i {
+    color: #2563eb;
+    font-size: 18px;
+}
+
+
+

@@ -1,0 +1,228 @@
+Request method: GET
+POST data: Array
+(
+)
+
+FILES data: Array
+(
+)
+
+Request method: GET
+POST data: Array
+(
+)
+
+FILES data: Array
+(
+)
+
+Request method: POST
+POST data: Array
+(
+    [uploaded_by] => jejejj
+    [title] => jejfrn
+    [content] => jjejeej
+)
+
+FILES data: Array
+(
+    [image] => Array
+        (
+            [name] => news_image.jpg
+            [full_path] => news_image.jpg
+            [type] => image/jpeg
+            [tmp_name] => /tmp/phpdOQSTq
+            [error] => 0
+            [size] => 81500
+        )
+
+)
+
+Request method: POST
+POST data: Array
+(
+    [uploaded_by] => jejejj
+    [title] => jejfrn
+    [content] => jjejeej
+)
+
+FILES data: Array
+(
+    [image] => Array
+        (
+            [name] => news_image.jpg
+            [full_path] => news_image.jpg
+            [type] => image/jpeg
+            [tmp_name] => /tmp/phpGGMiTu
+            [error] => 0
+            [size] => 81500
+        )
+
+)
+
+Request method: POST
+POST data: Array
+(
+    [uploaded_by] => nsnsnssn
+    [title] => ndndsn
+    [content] => nsnssnsn
+)
+
+FILES data: Array
+(
+    [image] => Array
+        (
+            [name] => news_image.jpg
+            [full_path] => news_image.jpg
+            [type] => image/jpeg
+            [tmp_name] => /tmp/phpv6loGc
+            [error] => 0
+            [size] => 71111
+        )
+
+)
+
+Request method: GET
+POST data: Array
+(
+)
+
+FILES data: Array
+(
+)
+
+Request method: GET
+POST data: Array
+(
+)
+
+FILES data: Array
+(
+)
+
+Request method: POST
+POST data: Array
+(
+    [uploaded_by] => jrjtjttjt
+    [title] => jfjfjffj
+    [content] => krjtfjfjr
+)
+
+FILES data: Array
+(
+    [image] => Array
+        (
+            [name] => news_image.jpg
+            [full_path] => news_image.jpg
+            [type] => image/jpeg
+            [tmp_name] => /tmp/phphib3RP
+            [error] => 0
+            [size] => 71111
+        )
+
+)
+
+Received Title: Waste Management
+Received Image URL: http://sanjuan-accfa.mywebcommunity.org/image.php?file=http://sanjuan-accfa.mywebcommunity.org/uploads/waste.jpg
+Received Title: Waste Management
+Received Image URL: http://sanjuan-accfa.mywebcommunity.org/image.php?file=http://sanjuan-accfa.mywebcommunity.org/uploads/waste.jpg
+Received Title: Waste Management
+Received Image URL: http://sanjuan-accfa.mywebcommunity.org/image.php?file=http://sanjuan-accfa.mywebcommunity.org/uploads/waste.jpg
+Received Title: Waste Management
+Received Image URL: http://sanjuan-accfa.mywebcommunity.org/image.php?file=http://sanjuan-accfa.mywebcommunity.org/uploads/waste.jpg
+Cleaned proj_img: uploads/waste.jpg
+Cleaned proj_img: uploads/waste.jpg
+Cleaned proj_img: uploads/waste.jpg
+Cleaned proj_img: uploads/waste.jpg
+Cleaned proj_img: uploads/waste.jpg
+Cleaned proj_img: uploads/waste.jpg
+Cleaned proj_img: uploads/waste.jpg
+Extracted filename: waste.jpg
+Extracted filename: waste.jpg
+Deleting project with proj_img: image.php
+Deleting project with proj_img: image.php and project_title: Waste Management
+Deleting project with proj_img: image.php and project_title: Waste Management
+Deleting project with proj_img: image.php and project_title: Waste Management
+Extracted filename: waste.jpg
+Deleting project with proj_img: image.php and project_title: Waste Management
+Deleting project with proj_img: image.php and project_title: Waste Management
+Extracted filename: waste.jpg
+Deleting project with proj_img: waste.jpg and project_title: Waste Managemen
+Deleting project with proj_img: 02a9e0db3f05185d4f9c960c50fb9a00.jpg and project_title: I'm Englishera halata
+Deleting project with proj_img: oral com.jfif and project_title: WATER FALL
+Extracted filename: joyceganda.jfif
+Extracted filename: joyceganda.jfif
+Extracted filename: joyceganda.jfif
+Extracted filename: joyceganda.jfif
+Extracted filename: joyceganda.jfif
+Extracted filename: joyceganda.jfif
+Extracted filename: joyceganda.jfif
+Extracted filename: joyceganda.jfif
+Extracted filename: joyceganda.jfif
+Extracted filename: joyceganda.jfif
+Extracted filename: joyceganda.jfif
+Extracted filename: joyceganda.jfif
+Extracted filename: joyceganda.jfif
+Extracted filename: joyceganda.jfif
+Extracted filename: joyceganda.jfif
+Extracted filename: joyceganda.jfif
+Extracted filename: joyceganda.jfif
+Extracted filename: joyceganda.jfif
+Received dp_id: 5
+Received dp_id: 5
+Received dp_id: 5
+Received dp_id: 5
+Received dp_id: 7
+Received dp_id: 7
+Received dp_id: 7
+Received dp_id: 11
+Received dp_id: 6
+Received dp_id: 6
+Received dp_id: 8
+Received dp_id: 12
+Received dp_id: 14
+Received dp_id: 15
+Received dp_id: 16
+Received dp_id: 6
+Received dp_id: 15
+Received dp_id: 6
+Received dp_id: 8
+Received dp_id: 12
+Received dp_id: 12
+Received dp_id: 12
+Received dp_id: 17
+Received dp_id: 17
+Received dp_id: 6
+Received dp_id: 6
+Received dp_id: 6
+Received dp_id: 8
+Received dp_id: 8
+Received dp_id: 20
+Received dp_id: 20
+Received dp_id: 12
+Received dp_id: 14
+Received dp_id: 18
+Received dp_id: 14
+Received dp_id: 14
+Received dp_id: 29
+Received dp_id: 29
+Received dp_id: 40
+Received dp_id: 40
+Received dp_id: 40
+Received dp_id: 41
+Received dp_id: 41
+Received dp_id: 41
+Received dp_id: 44
+Received dp_id: 44
+Received dp_id: 43
+Received dp_id: 42
+Received dp_id: 41
+Received dp_id: 29
+Received dp_id: 29
+Received dp_id: 30
+Received dp_id: 33
+Received dp_id: 29
+Received dp_id: 45
+Received dp_id: 30
+Received dp_id: 45
+Received dp_id: 29

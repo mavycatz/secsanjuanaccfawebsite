@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>San Juan ACCFA - Register</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script type="module" src="https://unpkg.com/ionicons@latest/dist/ionicons/ionicons.esm.js"></script>
+	<script nomodule src="https://unpkg.com/ionicons@latest/dist/ionicons/ionicons.js"></script>
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body class="flex items-center justify-center min-h-screen bg-gradient-to-r from-blue-100 to-purple-200 bg-cover bg-center" style="background-image: url('images/bg.png');">
+    <div class="flex w-4/5 max-w-4xl bg-white shadow-lg rounded-xl overflow-hidden">
+        
+        <div class="hidden md:flex flex-col justify-center items-center w-1/2 bg-gradient-to-br from-blue-300 to-blue-500 text-white p-8">
+            <h2 class="text-4xl font-bold">Join Us Today!</h2>
+            <p class="mt-4 text-lg text-center">Create an account and start managing your projects effectively.</p>
+        </div>
+
+        <div class="w-full md:w-1/2 p-8">
+		<a href="homead.php" class="text-blue-600 hover:text-blue-800 flex items-center mb-4">
+    		<i class="fas fa-arrow-left text-2xl mr-2"></i> 
+    		<span>Back to Home</span>
+		</a>
+            <h2 class="text-3xl font-semibold text-gray-900 text-center">Register</h2>
+            <form id="registerForm" class="mt-6 grid grid-cols-2 gap-4">
+                <div class="relative">
+                    <span class="absolute left-3 top-3 text-gray-400">
+                        <ion-icon name="person"></ion-icon>
+                    </span>
+                    <input type="text" id="username" name="username" required
+                        class="w-full pl-10 p-3 border rounded-lg focus:ring-2 focus:ring-blue-400">
+                    <label for="username" class="block text-gray-600 mt-1">Full Name</label>
+                </div>
+
+                <div class="relative">
+                    <span class="absolute left-3 top-3 text-gray-400">
+                        <ion-icon name="mail"></ion-icon>
+                    </span>
+                    <input type="email" id="useremail" name="useremail" required
+                        class="w-full pl-10 p-3 border rounded-lg focus:ring-2 focus:ring-blue-400">
+                    <label for="useremail" class="block text-gray-600 mt-1">Email</label>
+                </div>
+
+                <div class="relative">
+                    <span class="absolute left-3 top-3 text-gray-400">
+                        <ion-icon name="lock-closed"></ion-icon>
+                    </span>
+                    <input type="password" id="userpassword" name="userpassword" required
+                        class="w-full pl-10 p-3 border rounded-lg focus:ring-2 focus:ring-blue-400">
+                    <label for="userpassword" class="block text-gray-600 mt-1">Password</label>
+                </div>
+
+                <div class="relative">
+                    <span class="absolute left-3 top-3 text-gray-400">
+                        <ion-icon name="lock-closed"></ion-icon>
+                    </span>
+				<input type="password" id="confirm_password" name="confirm_password" required
+    				class="w-full pl-10 p-3 border rounded-lg focus:ring-2 focus:ring-blue-400">
+				<label for="confirm_password" class="block text-gray-600 mt-1">Confirm Password</label>
+                </div>
+
+                <div class="relative">
+                    <span class="absolute left-3 top-3 text-gray-400">
+                        <ion-icon name="person"></ion-icon>
+                    </span>
+                    <input type="text" id="userposition" name="userposition"
+                        class="w-full pl-10 p-3 border rounded-lg focus:ring-2 focus:ring-blue-400">
+                    <label for="userposition" class="block text-gray-600 mt-1">Position (optional)</label>
+                </div>
+
+                <div class="relative">
+                    <span class="absolute left-3 top-3 text-gray-400">
+                        <ion-icon name="image"></ion-icon>
+                    </span>
+                    <input type="text" id="imagename" name="imagename"
+                        class="w-full pl-10 p-3 border rounded-lg focus:ring-2 focus:ring-blue-400">
+                    <label for="imagename" class="block text-gray-600 mt-1">Profile Image Name (optional)</label>
+                </div>
+            </form>
+            
+            <button type="submit" form="registerForm"
+                class="w-full mt-4 p-3 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-all">Register</button>
+        </div>
+    </div>
+
+    <script>
+document.getElementById("registerForm").addEventListener("submit", function (event) {
+    event.preventDefault();
+    const formData = new FormData(this);
+
+    if (!formData.has("userposition")) {
+        formData.append("userposition", ""); 
+    }
+    if (!formData.has("imagename")) {
+        formData.append("imagename", ""); 
+    }
+
+    fetch("registerweb.php", {
+        method: "POST",
+        body: formData
+    })
+        .then(response => response.json())
+        .then(data => {
+            alert(data.message);
+            if (data.success === "1") {
+                window.location.href = "homead.php";
+            }
+        })
+        .catch(error => console.error("Error:", error));
+});
+
+    </script>
+
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</body>
+
+</html>

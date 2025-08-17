@@ -1,0 +1,184 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+body, html {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif; 
+    overflow-x: visible;
+}
+
+body {
+	background-image: linear-gradient(to bottom, #99ccff, #0066cc) !important;
+    min-height: 100vh;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    animation: backgroundAnimation 10s ease infinite;
+    padding-left: 290px; 
+}
+
+nav {
+    position: fixed;
+    left: 20px; 
+    top: 30px;
+    width: 250px;
+    height: calc(100vh - 60px); 
+    background: linear-gradient(45deg, #FFFFFF, #99CCFF);
+    border-radius: 20px; 
+    box-shadow: 4px 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 10px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    z-index: 1000;
+    overflow: hidden; 
+}
+
+nav .logo {
+    height: 50px;
+    margin-bottom: 15px; 
+    align-items: center;
+}
+
+nav .nav-links {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    align-items: center;
+}
+
+nav .nav-item {
+    width: 100%;
+    margin-bottom: 8px;
+    border-radius: 10px;
+    overflow: hidden;
+    background: rgba(0, 0, 0, 0.05);
+}
+
+nav a {
+    display: block;
+    font-size: 1em; 
+    font-weight: 500;
+    color: #2C3E50;
+    text-decoration: none;
+    padding: 12px; 
+    width: 100%;
+    text-align: left;
+    border-radius: 10px;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+nav a i {
+    color: #007BFF;
+    margin-right: 10px;
+    transition: color 0.3s ease;
+}
+
+nav a:hover i {
+    color: #0056b3;
+}
+
+nav a:hover {
+    color: #FFFFFF;
+    background: rgba(0, 0, 0, 0.1);
+    transform: scale(1.05);
+}
+
+nav .search-container {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 8px 0; 
+}
+
+nav .search-container input[type="text"] {
+    padding: 6px 12px; 
+    border: none;
+    border-radius: 25px;
+    font-size: 1em;
+    width: 80%;
+    outline: none;
+    margin-bottom: 8px; 
+}
+
+nav .search-container button {
+    padding: 6px 12px; 
+    border: none;
+    border-radius: 25px;
+    background: linear-gradient(45deg, #66b2ff, #99ccff);
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    outline: none;
+    width: 80%;
+}
+
+nav .search-container button:hover {
+    background-color: #99c2ee;
+}
+
+.main-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 30px;
+    margin: 50px auto;
+    background: rgba(255, 255, 255, 0.5);
+    border-radius: 20px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+    max-width: 1000px;
+    width: 90%;
+    text-align: center;
+    animation: fadeIn 2s ease-in-out;
+}
+
+@media screen and (max-width: 768px) {
+    nav {
+        width: 200px;
+    }
+
+    body {
+        padding-left: 200px; 
+    }
+
+    nav a {
+        font-size: 1em;
+        padding: 12px;
+    }
+
+    nav .search-container input[type="text"] {
+        width: 90%;
+    }
+
+    nav .search-container button {
+        width: 90%;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    nav {
+        width: 100%;
+        position: relative;
+        top: 0;
+        left: 0;
+        padding: 15px;
+        height: auto;
+    }
+
+    body {
+        padding-left: 0;
+    }
+
+    nav .search-container {
+        width: 100%;
+    }
+
+    nav a {
+        padding: 10px;
+    }
+}

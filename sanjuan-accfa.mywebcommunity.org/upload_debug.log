@@ -1,0 +1,379 @@
+Array
+(
+)
+Array
+(
+)
+Array
+(
+)
+Array
+(
+)
+Array
+(
+    [projectStatus] => In Progress
+    [projectDesc] => kekrkrdk
+    [projectTitle] => nrbfhdn
+)
+Array
+(
+    [projectImage] => Array
+        (
+            [name] => project_image.jpg
+            [full_path] => project_image.jpg
+            [type] => image/jpeg
+            [tmp_name] => /tmp/phpIoG0cC
+            [error] => 0
+            [size] => 495886
+        )
+
+)
+Array
+(
+    [projectStatus] => In Progress
+    [projectDesc] => kekrkrdk
+    [projectTitle] => nrbfhdn
+)
+Array
+(
+    [projectImage] => Array
+        (
+            [name] => project_image.jpg
+            [full_path] => project_image.jpg
+            [type] => image/jpeg
+            [tmp_name] => /tmp/phpACLxbD
+            [error] => 0
+            [size] => 495886
+        )
+
+)
+Array
+(
+    [projectStatus] => Completed
+    [projectDesc] => mememee
+    [projectTitle] => ndmdsm
+)
+Array
+(
+    [projectImage] => Array
+        (
+            [name] => project_image.jpg
+            [full_path] => project_image.jpg
+            [type] => image/jpeg
+            [tmp_name] => /tmp/php9vFpLU
+            [error] => 0
+            [size] => 630442
+        )
+
+)
+Array
+(
+    [projectStatus] => Completed
+    [projectDesc] => mememee
+    [projectTitle] => ndmdsm
+)
+Array
+(
+    [projectImage] => Array
+        (
+            [name] => project_image.jpg
+            [full_path] => project_image.jpg
+            [type] => image/jpeg
+            [tmp_name] => /tmp/phpD7SgGX
+            [error] => 0
+            [size] => 630442
+        )
+
+)
+Array
+(
+    [projectStatus] => In Progress
+    [projectDesc] => jejrjr
+    [projectTitle] => jerjjr
+)
+Array
+(
+    [projectImage] => Array
+        (
+            [name] => project_image.jpg
+            [full_path] => project_image.jpg
+            [type] => image/jpeg
+            [tmp_name] => /tmp/phpZTishf
+            [error] => 0
+            [size] => 303852
+        )
+
+)
+Array
+(
+    [projectStatus] => Completed
+    [projectDesc] => hsfjsjdjdjd
+    [projectTitle] => andok
+)
+Array
+(
+    [projectImage] => Array
+        (
+            [name] => project_image.jpg
+            [full_path] => project_image.jpg
+            [type] => image/jpeg
+            [tmp_name] => /tmp/phpvXBT7i
+            [error] => 0
+            [size] => 337425
+        )
+
+)
+Array
+(
+    [projectStatus] => In Progress
+    [projectDesc] => hhhh
+    [projectTitle] => hhhh
+)
+Array
+(
+    [projectImage] => Array
+        (
+            [name] => project_image.jpg
+            [full_path] => project_image.jpg
+            [type] => image/jpeg
+            [tmp_name] => /tmp/phpEvByZy
+            [error] => 0
+            [size] => 303852
+        )
+
+)
+Array
+(
+    [projectTitle] => hotdog
+    [projectDesc] => rnjrnjgnrjfn
+    [projectCost] => 10000000000000
+    [projectStatus] => Pending
+    [projectStartDate] => 2025-03-26
+    [projectApprove] => Approved
+)
+Array
+(
+    [projectImage] => Array
+        (
+            [name] => bgback.png
+            [full_path] => bgback.png
+            [type] => image/png
+            [tmp_name] => /tmp/php630O6x
+            [error] => 0
+            [size] => 971610
+        )
+
+)
+Array
+(
+    [projectTitle] => hotdog
+    [projectDesc] => rnjrnjgnrjfn
+    [projectCost] => 10000000000000
+    [projectStatus] => Pending
+    [projectStartDate] => 2025-03-26
+    [projectApprove] => Approved
+)
+Array
+(
+    [projectImage] => Array
+        (
+            [name] => bgback.png
+            [full_path] => bgback.png
+            [type] => image/png
+            [tmp_name] => /tmp/phpTtbkrx
+            [error] => 0
+            [size] => 971610
+        )
+
+)
+Array
+(
+    [projectStatus] => In Progress
+    [projectDesc] => ghytt
+    [projectTitle] => yuyy
+)
+Array
+(
+    [projectImage] => Array
+        (
+            [name] => project_image.jpg
+            [full_path] => project_image.jpg
+            [type] => image/jpeg
+            [tmp_name] => /tmp/phpS2FPog
+            [error] => 0
+            [size] => 81500
+        )
+
+)
+Array
+(
+    [projectStatus] => Completed
+    [projectDesc] => hotdogss
+    [projectTitle] => hotdogss
+)
+Array
+(
+    [projectImage] => Array
+        (
+            [name] => project_image.jpg
+            [full_path] => project_image.jpg
+            [type] => image/jpeg
+            [tmp_name] => /tmp/phpyD2Zn8
+            [error] => 0
+            [size] => 103769
+        )
+
+)
+Array
+(
+    [projectStatus] => Completed
+    [projectDesc] => hotdogss
+    [projectTitle] => hotdogss
+)
+Array
+(
+    [projectImage] => Array
+        (
+            [name] => project_image.jpg
+            [full_path] => project_image.jpg
+            [type] => image/jpeg
+            [tmp_name] => /tmp/phps0eXe9
+            [error] => 0
+            [size] => 103769
+        )
+
+)
+Array
+(
+    [projectStatus] => On Hold
+    [projectDesc] => kkdkddkd
+    [projectTitle] => jejej
+)
+Array
+(
+    [projectImage] => Array
+        (
+            [name] => project_image.jpg
+            [full_path] => project_image.jpg
+            [type] => image/jpeg
+            [tmp_name] => /tmp/phpkcwJce
+            [error] => 0
+            [size] => 81500
+        )
+
+)
+Array
+(
+    [projectStatus] => On Hold
+    [projectDesc] => kkdkddkd
+    [projectTitle] => jejej
+)
+Array
+(
+    [projectImage] => Array
+        (
+            [name] => project_image.jpg
+            [full_path] => project_image.jpg
+            [type] => image/jpeg
+            [tmp_name] => /tmp/phpTCaP6e
+            [error] => 0
+            [size] => 81500
+        )
+
+)
+Array
+(
+    [projectStatus] => Completed
+    [projectDesc] => Hhefhrjdididieie
+    [projectTitle] => LheiandBrandog
+)
+Array
+(
+    [projectImage] => Array
+        (
+            [name] => project_image.jpg
+            [full_path] => project_image.jpg
+            [type] => image/jpeg
+            [tmp_name] => /tmp/phpMf5XrB
+            [error] => 0
+            [size] => 81500
+        )
+
+)
+Array
+(
+    [projectStatus] => Not Started
+    [projectDesc] => dfjfjdkddk
+    [projectTitle] => dndndnddn
+)
+Array
+(
+    [projectImage] => Array
+        (
+            [name] => project_image.jpg
+            [full_path] => project_image.jpg
+            [type] => image/jpeg
+            [tmp_name] => /tmp/phpsCjuI9
+            [error] => 0
+            [size] => 793687
+        )
+
+)
+Array
+(
+    [projectStatus] => In Progress
+    [projectDesc] => Brandon
+    [projectTitle] => Brandon
+)
+Array
+(
+    [projectImage] => Array
+        (
+            [name] => project_image.jpg
+            [full_path] => project_image.jpg
+            [type] => image/jpeg
+            [tmp_name] => /tmp/phpWoQTBk
+            [error] => 0
+            [size] => 793687
+        )
+
+)
+Array
+(
+    [projectStatus] => In Progress
+    [projectDesc] => none
+    [projectTitle] => Health Assist
+)
+Array
+(
+    [projectImage] => Array
+        (
+            [name] => project_image.jpg
+            [full_path] => project_image.jpg
+            [type] => image/jpeg
+            [tmp_name] => /tmp/phpXxvo33
+            [error] => 0
+            [size] => 61444
+        )
+
+)
+Array
+(
+    [projectStatus] => In Progress
+    [projectDesc] => Assist
+    [projectTitle] => Healthcare
+)
+Array
+(
+    [projectImage] => Array
+        (
+            [name] => project_image.jpg
+            [full_path] => project_image.jpg
+            [type] => image/jpeg
+            [tmp_name] => /tmp/phpGm2L1h
+            [error] => 0
+            [size] => 184380
+        )
+
+)
